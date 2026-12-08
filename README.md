@@ -1,4 +1,4 @@
-# Survive, Pacil! (Versi Python OOP + Pygame)
+# Survive, Pacil! (Python OOP + Pygame)
 
 Proyek simulasi kehidupan dan literasi keuangan **30 hari** sebagai **Panda**, mahasiswa Fasilkom UI, bersama **Palem** dan **Pacul**.
 
