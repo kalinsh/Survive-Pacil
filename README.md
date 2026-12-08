@@ -2,9 +2,9 @@
 
 Proyek simulasi kehidupan dan literasi keuangan **30 hari** sebagai **Panda**, mahasiswa Fasilkom UI, bersama **Palem** dan **Pacul**.
 
-## Fitur Utama & Pembaruan Terbaru
+## Fitur Utama
 - Dibangun penuh menggunakan **Python OOP** (`class` terpisah untuk model data, engine simulasi, pengelola audio, komponen UI, dan aplikasi utama) + **Pygame**.
-- **Aturan Awal Baru**: Seluruh bar kesehatan, kebahagiaan, akademik, dan uang dimulai dari **50%** dengan uang saku awal **Rp1.500.000**.
+- **Aturan Awal**: Seluruh bar kesehatan, kebahagiaan, akademik, dan uang dimulai dari **50%** dengan uang saku awal **Rp1.500.000**.
 - **Pengeluaran Realistis Mahasiswa Kos**:
   - Tagihan token listrik bulanan (`Rp100.000`) & paket data internet bulanan (`Rp50.000`).
   - Galon air minum kos setiap 2 minggu (`Rp22.000`).
