@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Survive, Pacil! (Versi Python OOP + Pygame)
 
 Proyek simulasi kehidupan dan literasi keuangan **30 hari** sebagai **Panda**, mahasiswa Fasilkom UI, bersama **Palem** dan **Pacul**.
@@ -5,6 +6,15 @@ Proyek simulasi kehidupan dan literasi keuangan **30 hari** sebagai **Panda**, m
 ## Fitur Utama & Pembaruan Terbaru
 - Dibangun penuh menggunakan **Python OOP** (`class` terpisah untuk model data, engine simulasi, pengelola audio, komponen UI, dan aplikasi utama) + **Pygame**.
 - **Aturan Awal Baru**: Seluruh bar kesehatan, kebahagiaan, akademik, dan uang dimulai dari **50%** dengan uang saku awal **Rp1.500.000**.
+=======
+# Survive, Pacil! (Python OOP + Pygame)
+
+Proyek simulasi kehidupan dan literasi keuangan **30 hari** sebagai **Panda**, mahasiswa Fasilkom UI, bersama **Palem** dan **Pacul**.
+
+## Fitur Utama
+- Dibangun penuh menggunakan **Python OOP** (`class` terpisah untuk model data, engine simulasi, pengelola audio, komponen UI, dan aplikasi utama) + **Pygame**.
+- **Aturan Awal**: Seluruh bar kesehatan, kebahagiaan, akademik, dan uang dimulai dari **50%** dengan uang saku awal **Rp1.500.000**.
+>>>>>>> 87a68a1927b0c2f0522bf944134f8f027f9f8064
 - **Pengeluaran Realistis Mahasiswa Kos**:
   - Tagihan token listrik bulanan (`Rp100.000`) & paket data internet bulanan (`Rp50.000`).
   - Galon air minum kos setiap 2 minggu (`Rp22.000`).
