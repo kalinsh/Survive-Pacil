@@ -1,17 +1,4 @@
-<<<<<<< HEAD
 # Survive, Pacil!
-=======
-<<<<<<< HEAD
-# Survive, Pacil! (Versi Python OOP + Pygame)
-
-Proyek simulasi kehidupan dan literasi keuangan **30 hari** sebagai **Panda**, mahasiswa Fasilkom UI, bersama **Palem** dan **Pacul**.
-
-## Fitur Utama & Pembaruan Terbaru
-- Dibangun penuh menggunakan **Python OOP** (`class` terpisah untuk model data, engine simulasi, pengelola audio, komponen UI, dan aplikasi utama) + **Pygame**.
-- **Aturan Awal Baru**: Seluruh bar kesehatan, kebahagiaan, akademik, dan uang dimulai dari **50%** dengan uang saku awal **Rp1.500.000**.
-=======
-# Survive, Pacil! (Python OOP + Pygame)
->>>>>>> d21ccd6056feb097e3fb21c7de5f47213841def5
 
 Game simulasi kehidupan dan literasi keuangan selama 30 hari. Pemain menjadi Panda, mahasiswa Fasilkom UI, bersama Palem dan Pacul. Dibuat dengan Python OOP dan PyGame untuk proyek kelompok DDP 1 (Semester Gasal 2026-2027).
 
@@ -20,7 +7,6 @@ Game simulasi kehidupan dan literasi keuangan selama 30 hari. Pemain menjadi Pan
 Mahasiswa baru sering belum terbiasa mengatur uang bulanan, sehingga kesehatan, akademik, dan kebahagiaan ikut terganggu. [Tambahkan hasil survei kalian, kalau ada.]
 
 ## Fitur Utama
-<<<<<<< HEAD
 
 - Dibangun dengan Python OOP: class terpisah untuk model data, engine simulasi, pengelola audio, komponen UI, dan aplikasi utama.
 - Aturan awal: bar kesehatan, kebahagiaan, dan akademik dimulai dari 50%, dengan uang saku awal Rp1.500.000.
@@ -32,17 +18,6 @@ Mahasiswa baru sering belum terbiasa mengatur uang bulanan, sehingga kesehatan, 
 - 5 ending dan rapor akhir berisi ringkasan pengeluaran dan tips.
 - Aset: 10 sprite karakter PNG, 5 latar adegan, 4 audio MP3 (BGM, SFX klik, notifikasi), dan font Fredoka di `assets/fonts/`.
 
-=======
-- Dibangun penuh menggunakan **Python OOP** (`class` terpisah untuk model data, engine simulasi, pengelola audio, komponen UI, dan aplikasi utama) + **Pygame**.
-- **Aturan Awal**: Seluruh bar kesehatan, kebahagiaan, akademik, dan uang dimulai dari **50%** dengan uang saku awal **Rp1.500.000**.
->>>>>>> 87a68a1927b0c2f0522bf944134f8f027f9f8064
-- **Pengeluaran Realistis Mahasiswa Kos**:
-  - Tagihan token listrik bulanan (`Rp100.000`) & paket data internet bulanan (`Rp50.000`).
-  - Galon air minum kos setiap 2 minggu (`Rp22.000`).
-  - Kebutuhan hidup mingguan (sampo & sabun, odol & tisu, skincare & face wash, snack & stok belajar).
-  - Event darurat **kecelakaan di jalan kampus** menjelang akhir bulan (Hari 27).
-- Menggunakan **10 sprite karakter PNG transparan**, **5 background scene**, **4 track audio MP3** (BGM + SFX klik & notifikasi), dan **font Fredoka** asli yang sudah dibundel di `assets/fonts/`.
->>>>>>> d21ccd6056feb097e3fb21c7de5f47213841def5
 
 ## Struktur File
 
