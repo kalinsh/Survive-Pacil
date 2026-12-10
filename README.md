@@ -45,9 +45,9 @@ python main.py
 
 ## Anggota Kelompok
 
-- Shinta Maharani Kalyna
-- Tubagus Mohammad Fahri Arrazi
-- Widia Talenta Silalahi
+- Shinta Maharani Kalyna 2606860196
+- Tubagus Mohammad Fahri Arrazi 2606888540
+- Widia Talenta Silalahi 2606888591 
 
 ## Kredit
 
